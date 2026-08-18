@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Todozer" parent="Theme.MaterialComponents.Light" />
+</resources>
